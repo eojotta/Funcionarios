@@ -1,0 +1,91 @@
+/*reset css */
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    text-decoration: none;
+
+
+}
+
+
+    main {
+    background-color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+    }      
+
+h1 {
+    width: 100vw;
+    font-size: 60px;
+    font-family: sans-serif;
+    background-color: lightskyblue;
+    display: flex;
+    align-items: top;
+    
+}
+
+img {
+    border-radius: 200px;
+    display: flex;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    align-items: center;
+    justify-items: center;
+    padding: 20px;
+
+}
+
+h2 {
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    flex-direction: column;
+    color: gray;
+    
+}
+
+.João {
+    gap: 70px;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    border: 20px;
+    border-color: gray;
+    border-style: groove;
+    border-radius: 20px;
+    border-width: 3px;
+    border-bottom: 5px 5x 10px rgba(0.0.0.3);
+}
+
+.Estephano {
+  
+    gap: 70px;
+    border: 20px;
+    border-color: gray;
+    border-style: groove;
+    border-radius: 20px;
+    border-width: 3px;
+    border-bottom: 5px 5x 10px rgba(0.0.0.3);
+}
+
+.Enzzo {
+    
+    gap: 70px;
+    border: 20px;
+    border-color: gray;
+    border-style: groove;
+    border-radius: 20px;
+    border-width: 3px;
+    border-bottom: 5px 5x 10px rgba(0.0.0.3);
+}
+.fotos{
+    display: flex;
+    gap: 32px;
+}
